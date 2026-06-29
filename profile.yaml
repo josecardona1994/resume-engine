@@ -1,0 +1,159 @@
+personal:
+  name: Jose Aristides Cardona
+  title: Financial / Data Analyst
+  email: josearistidescardona@gmail.com
+  phone: 0411293773
+  location: 395/Bourke St VIC 3000
+  linkedin: linkedin.com/in/jose-aristides-cardona
+  github: github.com/josecardona1994
+profile_summary: 'Finance professional transitioning into IT with a strong background
+  in financial administration, economics and investment management. Currently pursuing
+  a Master''s in IT at Universal Higher Education (UHE) in Melbourne, Australia. Passionate
+  about data analysis, database management, and financial technology solutions. Fluent
+  knowledge in Python, SQL, and business intelligence tools such as Power BI. Seeking
+  an entry-level opportunity in IT, particularly in data administration or related
+  fields.
+
+  '
+education:
+- period: 2024 – 2027
+  institution: UNIVERSAL HIGHER EDUCATION (ONGOING)
+  degree: Master of Information Technology
+- period: 2013 – 2018
+  institution: UNIVERSITY OF QUINDIO
+  degree: Bachelor of Financial Administration
+experience:
+- period: 2025 – PRESENT
+  company: TELUS INTERNATIONAL — AUSTRALIA
+  title: Data Analyst
+  bullets:
+  - Evaluated search engine results and queries to assess relevance, accuracy, and
+    user intent across specific local markets and regional contexts.
+  - Conducted research and evaluation tasks on digital maps to verify routes, locations,
+    and map data accuracy for global users.
+  - Reviewed audio, news, and social media content to validate facts, detect biases,
+    and ensure information integrity across platforms.
+  - Delivered clean, annotated datasets to support training, improvement, and localisation
+    of machine learning models for major global clients.
+  - Performed structured online research following strict project guidelines to investigate,
+    compare, and verify data validity across web sources.
+- period: 2018 – 2021
+  company: JHOZAN CONTRERAS OBRAS CIVILES S.A.S — COLOMBIA
+  title: Financial / Accounting Assistant
+  bullets:
+  - Executed timely payments to suppliers and employees, maintaining accurate financial
+    records and ensuring compliance with project timelines.
+  - Produced monthly and project-based financial reports, providing full accounting
+    documentation for ongoing projects.
+  - Assisted with environmental regulation compliance for the organisation, supporting
+    reporting tasks to regulatory bodies.
+  - Collaborated with engineers, project managers and stakeholders to ensure smooth
+    financial operations and reporting accuracy across all departments.
+- period: 2014 – 2016
+  company: CENPAROV — COLOMBIA
+  title: Financial Data Manager
+  bullets:
+  - Designed and maintained ETL pipelines to consolidate and prepare financial data
+    for monthly and quarterly reporting.
+  - Conducted data profiling, anomaly monitoring and variance analysis, helping to
+    identify cost-saving opportunities.
+  - Managed client relationships, providing timely updates on regional tax obligations
+    and ensuring full compliance with government standards.
+  - Led analytical reviews of public liabilities, advising management on portfolio
+    performance based on quantitative financial indicators.
+  - Provided administrative support across departments while implementing process
+    improvements that enhanced reporting efficiency and reduced manual workload.
+- period: 2022 – 2023
+  company: WORLD INVESTORS NETWORK — COLOMBIA (OUTSOURCING)
+  title: Financial / Accounting Assistant
+  bullets:
+  - Executed buy/sell trades across various financial instruments, monitoring market
+    trends to capitalise on short- and long-term investment opportunities.
+  - Advised clients on investment strategies, portfolio diversification and market
+    risks, leading to enhanced client satisfaction and portfolio performance.
+  - Conducted in-depth financial analysis and interpreted economic indicators to support
+    data-driven trading decisions.
+  - Maintained client relationships, providing timely updates on portfolio performance
+    and adjusting strategies based on market shifts and personal goals.
+  - Ensured compliance with regulatory standards and internal policies in all advisory
+    and trading activities.
+skills:
+- name: Project Management
+  icon: notion
+  color: '000000'
+- name: Power BI
+  icon: powerbi
+  color: F2C811
+- name: Python
+  icon: python
+  color: 3776AB
+- name: SQL
+  icon: postgresql
+  color: 4169E1
+- name: Excel
+  icon: microsoftexcel
+  color: '217346'
+- name: Financial Indicators
+  icon: chartdotjs
+  color: FF6384
+- name: ETL / Data Pipelines
+  icon: databricks
+  color: FF3621
+languages:
+- name: Spanish
+  level: Native
+- name: English
+  level: Professional
+certificates:
+- Calculation and Interpretation of Financial Indicators
+- Financial Analysis
+- Business Management
+- ISO 9001:2008 Internal Quality Audit
+- Safety Inspection with a Management Approach
+- Data Analyst
+non_cert_skills:
+- name: Blockchain Technology
+  icon: bitcoin
+  color: F7931A
+- name: Smart Contracts
+  icon: ethereum
+  color: 3C3C3D
+- name: Mining Rig & ASIC Configuration
+  icon: nvidia
+  color: 76B900
+projects:
+- name: Resume Engine
+  github: github.com/josecardona1994/resume-engine
+  tags: [Python, Claude AI, Playwright, Tkinter, YAML]
+  description: Built an AI-powered resume automation tool that generates professional
+    PDF and DOCX resumes from a structured YAML profile. Integrated Claude AI for
+    conversational profile updates, LinkedIn data export sync, and a desktop GUI —
+    eliminating manual resume maintenance.
+
+- name: AegisPay — IoT Network Security Monitor
+  github: github.com/josecardona1994/aegispay
+  tags: [Python, Kali Linux, ARP Detection, Network Security, IoT]
+  description: Developed a real-time network security monitoring tool for IoT payment
+    infrastructure. Implemented ARP spoofing detection, rogue device identification,
+    and automated alerting across a simulated enterprise network topology.
+
+- name: SolarShield — SolarWinds Attack Detection
+  github: github.com/josecardona1994/solarshield
+  tags: [Python, Splunk, SIEM, Threat Detection, PowerShell]
+  description: Built a detection and response system for SolarWinds-style supply chain
+    attacks. Designed SIEM rules, log analysis pipelines, and forensic indicators
+    to identify malicious backdoor behaviour in enterprise environments.
+
+- name: VP FVG Scalper EA — Algorithmic Trading Bot
+  github: github.com/josecardona1994/vp-fvg-scalper
+  tags: [MQL5, MetaTrader 5, Algorithmic Trading, XAUUSD, Prop Firm]
+  description: Engineered a fully automated Expert Advisor for XAUUSD on MetaTrader 5,
+    implementing Volume Profile and Fair Value Gap strategies with dynamic risk management
+    and prop firm compliance controls.
+
+- name: Secure Bridge — Vulnerability Disclosure Platform
+  github: github.com/josecardona1994/secure-bridge
+  tags: [Full-Stack, Security, VDP, React, Node.js]
+  description: Co-developed a full-stack Vulnerability Disclosure Platform enabling
+    organisations to receive, triage, and manage security reports from external researchers.
+    Delivered system architecture and live stakeholder presentation.

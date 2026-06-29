@@ -1,0 +1,8 @@
+anthropic
+pyyaml
+typer[all]
+jinja2
+playwright
+python-docx
+rich
+python-dotenv

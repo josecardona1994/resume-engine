@@ -1,0 +1,7 @@
+.env
+output/
+icons/*.b64
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
